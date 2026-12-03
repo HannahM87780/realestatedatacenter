@@ -57,3 +57,4 @@ inquiries are welcome: contact@realestatedatacenter.com
 - "Hyperscale Data Center Site Selection Criteria: Power First, Then Everything Else" (2026-11-24): https://realestatedatacenter.com/articles/hyperscale-data-center-site-selection-criteria/
 - "Data Center Power Requirements for Site Selection: The Numbers a Site Has to Hit" (2026-11-26): https://realestatedatacenter.com/articles/data-center-power-requirements-for-site-selection/
 - "How Much Land Does a Data Center Need? Acres per MW, Worked Out" (2026-12-01): https://realestatedatacenter.com/articles/how-much-land-does-a-data-center-need/
+- "Data Center Zoning Moratoriums by State: What a Pause Does to Land Value" (2026-12-03): https://realestatedatacenter.com/articles/data-center-zoning-moratoriums-by-state/
