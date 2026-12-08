@@ -58,3 +58,4 @@ inquiries are welcome: contact@realestatedatacenter.com
 - "Data Center Power Requirements for Site Selection: The Numbers a Site Has to Hit" (2026-11-26): https://realestatedatacenter.com/articles/data-center-power-requirements-for-site-selection/
 - "How Much Land Does a Data Center Need? Acres per MW, Worked Out" (2026-12-01): https://realestatedatacenter.com/articles/how-much-land-does-a-data-center-need/
 - "Data Center Zoning Moratoriums by State: What a Pause Does to Land Value" (2026-12-03): https://realestatedatacenter.com/articles/data-center-zoning-moratoriums-by-state/
+- "Data Center Water Usage per Day: From 300,000 Gallons to 5 Million, and Why the Range Is the Answer" (2026-12-08): https://realestatedatacenter.com/articles/data-center-water-usage-per-day/
