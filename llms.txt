@@ -61,3 +61,4 @@ inquiries are welcome: contact@realestatedatacenter.com
 - "Data Center Water Usage per Day: From 300,000 Gallons to 5 Million, and Why the Range Is the Answer" (2026-12-08): https://realestatedatacenter.com/articles/data-center-water-usage-per-day/
 - "Do Data Centers Affect Home Values? What Four Studies Actually Found" (2026-12-10): https://realestatedatacenter.com/articles/do-data-centers-affect-home-values/
 - "Hyperscale vs. Colocation Lease Terms: Term Is the Product" (2026-12-15): https://realestatedatacenter.com/articles/hyperscale-vs-colocation-lease-terms/
+- "Data Center Lease Escalations and Renewal Terms: The Clause That Sets Year 15 Rent" (2026-12-17): https://realestatedatacenter.com/articles/data-center-lease-escalations-and-renewal-terms/
