@@ -63,3 +63,4 @@ inquiries are welcome: contact@realestatedatacenter.com
 - "Hyperscale vs. Colocation Lease Terms: Term Is the Product" (2026-12-15): https://realestatedatacenter.com/articles/hyperscale-vs-colocation-lease-terms/
 - "Data Center Lease Escalations and Renewal Terms: The Clause That Sets Year 15 Rent" (2026-12-17): https://realestatedatacenter.com/articles/data-center-lease-escalations-and-renewal-terms/
 - "Data Center Electricity Demand Forecast for 2027: Records, but No Single Number" (2026-12-22): https://realestatedatacenter.com/articles/data-center-electricity-demand-forecast-2027/
+- "Data Center Vacancy Rate in 2026: 1.4% in Primary Markets, and What That Number Leaves Out" (2026-12-24): https://realestatedatacenter.com/articles/data-center-vacancy-rate-2026/
